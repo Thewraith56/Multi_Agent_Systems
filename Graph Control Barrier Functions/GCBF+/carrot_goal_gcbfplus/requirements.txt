@@ -1,0 +1,27 @@
+jax==0.4.30
+jaxlib==0.4.30
+flax==0.8.5
+optax==0.2.3
+orbax-checkpoint==0.5.20
+tensorflow-probability==0.24.0
+equinox==0.11.4
+jaxtyping==0.2.33
+numpy==1.26.4
+scipy==1.13.1
+chex==0.1.86
+jraph
+einops
+matplotlib
+opencv-python-headless
+tqdm
+pyyaml
+seaborn
+loguru
+attrs
+rich
+colour
+control
+wandb
+ipdb
+pandas
+jaxproxqp @ git+https://github.com/oswinso/jaxproxqp.git

@@ -1,0 +1,30 @@
+# Versions used for every run in this project (Python 3.10). On GPU install "jax[cuda12]==0.4.30" instead of jax/jaxlib.
+jax==0.4.30
+jaxlib==0.4.30
+flax==0.8.5
+optax==0.2.3
+chex==0.1.86
+orbax-checkpoint==0.5.20
+jraph
+jaxtyping==0.2.33
+numpy<2
+scipy<1.14
+einops
+equinox==0.11.4
+tensorflow-probability==0.24.0
+control
+matplotlib
+seaborn
+pandas
+pyyaml
+tqdm
+loguru
+attrs
+rich
+colour
+wandb
+ipdb
+psutil
+opencv-python-headless
+pytest
+jaxproxqp @ git+https://github.com/oswinso/jaxproxqp.git
